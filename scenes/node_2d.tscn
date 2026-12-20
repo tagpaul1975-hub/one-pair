@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://d4lkxt05ygkbh"]
+
+[ext_resource type="Texture2D" uid="uid://dfpmvg5hagx8c" path="res://assets/1st_pixelart.png" id="1_wtcfe"]
+
+[node name="Node2D" type="Node2D" unique_id=445661108]
+
+[node name="CharacterBody2D" type="CharacterBody2D" parent="." unique_id=1764479349]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="CharacterBody2D" unique_id=464531816]
+
+[node name="Sprite2D" type="Sprite2D" parent="CharacterBody2D" unique_id=1188088037]
+texture = ExtResource("1_wtcfe")
+hframes = 4
+vframes = 3
